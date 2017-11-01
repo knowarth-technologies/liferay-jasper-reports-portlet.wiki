@@ -21,7 +21,11 @@ Jasper report is most popular open source reporting engine. Keeping that in mind
 3. com.liferay.portal.reports.engine.console.web-1.0.1.jar
 4. com.liferay.portal.reports.engine.jasper-1.0.8.jar
 
-**Step 2:** Disable Expose global from Control Panel > System Setting  >  Foundation  > JavaScript Loader . 
+                    Fig :1.
+![](https://github.com/knowarth-technologies/liferay-jasper-reports-portlet/blob/master/Images/First.png)
+
+**Step 2:** Disable Expose global from Control Panel > System Setting  >  Foundation  > JavaScript Loader .
+
 
 **Step 3:** Copy the Jasper Report Jars file in deploy folder of Tomcat Application Server.
 1. jasper-report-api.jar
