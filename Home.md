@@ -14,8 +14,7 @@ Jasper report is most popular open source reporting engine. Keeping that in mind
 
 ### **Steps for easy Configuration:**
 
-**Step 1**:  Please download lpkg or jar files of Liferay reports plugin from below URL 
-https://web.liferay.com/marketplace/-/mp/application/15100467
+**Step 1**:  Please download lpkg or jar files of Liferay reports plugin from below URL [https://web.liferay.com/marketplace/-/mp/application/15100467](https://web.liferay.com/marketplace/-/mp/application/15100467)
 
 **Step 2:** Copy the downloaded lpkg or jar files into deploy folder of liferay tomcat.
 
