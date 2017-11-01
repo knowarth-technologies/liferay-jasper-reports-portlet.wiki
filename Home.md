@@ -3,7 +3,7 @@ Jasper report is most popular open source reporting engine. Keeping that in mind
 
 **Problems:**
 * Liferay’s Report admin portlet is not user-friendly because in this portlet, Uploading defination (jrxml file) to download report we have to navigate different pages.
-* In Liferay’s Report admin portlet we have to add parameter like key and type manually.
+* In Liferay’s Report admin portlet we have to add parameter like key and type manually so it will be prone to errors.
 * In Liferay’s Report admin portlet all definitions are not visible to based on permissions.
 
 **Solution:**
