@@ -34,6 +34,6 @@ Jasper report is most popular open source reporting engine. Keeping that in mind
 
 **Step 6:** After Selecting definition you can download and preview report.
 
-### **NOTE :** You can Preview report in case of only data not for charts and graphs.
+### **NOTE : You can Preview report in case of only data not for charts and graphs.
 
-### **Support:** Please feel free to contact us on contact@knowarth.com for any issue/suggestions.
+### **Support: Please feel free to contact us on contact@knowarth.com for any issue/suggestions.
