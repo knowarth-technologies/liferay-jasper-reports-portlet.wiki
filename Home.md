@@ -21,11 +21,11 @@ Jasper report is most popular open source reporting engine. Keeping that in mind
 3. com.liferay.portal.reports.engine.console.web-1.0.1.jar
 4. com.liferay.portal.reports.engine.jasper-1.0.8.jar
 
-                    Fig :1.
 ![](https://github.com/knowarth-technologies/liferay-jasper-reports-portlet/blob/master/Images/First.png)
 
 **Step 2:** Disable Expose global from Control Panel > System Setting  >  Foundation  > JavaScript Loader .
 
+![](https://github.com/knowarth-technologies/liferay-jasper-reports-portlet/blob/master/Images/Second.png)
 
 **Step 3:** Copy the Jasper Report Jars file in deploy folder of Tomcat Application Server.
 1. jasper-report-api.jar
@@ -34,9 +34,16 @@ Jasper report is most popular open source reporting engine. Keeping that in mind
 
 **Step 4 :** Now add definition from Configuration > Report Admin Portlet.
 
+![](https://github.com/knowarth-technologies/liferay-jasper-reports-portlet/blob/master/Images/Third.png)
+
+![](https://github.com/knowarth-technologies/liferay-jasper-reports-portlet/blob/master/Images/Forth.png)
+
 **Step 5:** Navigate to “Configuration” in Jasper Report plug-in , where you can select definition based on role’s view permission.
 
+![](https://github.com/knowarth-technologies/liferay-jasper-reports-portlet/blob/master/Images/Fifth.png)
+
 **Step 6:** After Selecting definition you can download and preview report.
+![](https://github.com/knowarth-technologies/liferay-jasper-reports-portlet/blob/master/Images/Sixth.png)
 
 ### **NOTE :** 
    You can Preview report in case of only data not for charts and graphs.
