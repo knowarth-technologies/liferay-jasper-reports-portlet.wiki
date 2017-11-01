@@ -1,18 +1,18 @@
 # **Jasper report - Plug-in for Liferay DXP	platform**
 Jasper report is most popular open source reporting engine. Keeping that in mind, KNOWARTH has created “Jasper Report” a flexible plug-in that can be customized to meet various organizational requirements.
 
-**Problems:**
+### **Problems:**
 * Liferay’s Report admin portlet is not user-friendly because in this portlet, Uploading defination (jrxml file) to download report we have to navigate different pages.
 * In Liferay’s Report admin portlet we have to add parameter like key and type manually so it will be prone to errors.
 * In Liferay’s Report admin portlet all definitions are not visible to based on permissions.
 
-**Solution:**
+### **Solution:**
 * Jasper report plug-in is configurable in which you can choose definition based on role’s view permission.
 * Parameters will be fetched automatically from the jrxml file and it will generate input elements based on selected jrxml so we don’t have to add key and type of parameters manually.
 * Jasper report plug-in is user-friendly because from single page we can generate, download and Preview report.
 * Jasper report plug-in is accessible to any user so only admin needs to add definitions(jrxml) from Liferay Report Admin Portlet.
 
-**Steps for easy Configuration:**
+### **Steps for easy Configuration:**
 
 **Step 1**: Copy the Jars file in deploy folder of Tomcat Application Server.
 
@@ -34,7 +34,7 @@ Jasper report is most popular open source reporting engine. Keeping that in mind
 
 **Step 6:** After Selecting definition you can download and preview report.
 
-**NOTE :** You can Preview report in case of only data not for charts and graphs.
+### **NOTE :** You can Preview report in case of only data not for charts and graphs.
 
-**Support:**
+### **Support:**
 Please feel free to contact us on contact@knowarth.com for any issue/suggestions.
