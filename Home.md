@@ -2,15 +2,15 @@
 Jasper report is most popular open source reporting engine. Keeping that in mind, KNOWARTH has created “Jasper Report” a flexible plug-in that can be customized to meet various organizational requirements.
 
 ### **Problems:**
-* Liferay’s Report admin portlet is not user-friendly because in this portlet, Uploading defination (jrxml file) to download report we have to navigate different pages.
-* In Liferay’s Report admin portlet we have to add parameter like key and type manually so it will be prone to errors.
-* In Liferay’s Report admin portlet all definitions are not visible to based on permissions.
+* Report Admin portlet in Liferay is sensitive and users need to navigate different pages in order to upload and download reports with jrxml files. 
+* Manually adding Keys and type of parameters increase possibility of errors in reports.
+* Visibility of all the definitions of based on permissions is challenging.
 
 ### **Solution:**
-* Jasper report plug-in is configurable in which you can choose definition based on role’s view permission.
+* Jasper Report Plug-in is configurable to choose between definitions based upon role’s view permission.
 * Parameters will be fetched automatically from the jrxml file and it will generate input elements based on selected jrxml so we don’t have to add key and type of parameters manually.
 * Jasper report plug-in is user-friendly because from single page we can generate, download and Preview report.
-* Jasper report plug-in is accessible to any user so only admin needs to add definitions(jrxml) from Liferay Report Admin Portlet.
+* Jasper Report Plug-in is accessible to any user, even if user don’t have a any role or permissions. Admin has to add jrxml definition from Configuration.
 
 ### **Steps for easy Configuration:**
 
@@ -20,7 +20,7 @@ Jasper report is most popular open source reporting engine. Keeping that in mind
 
 ![](https://github.com/knowarth-technologies/liferay-jasper-reports-portlet/blob/master/Images/First.png)
 
-**Step 3:** Disable Expose global from Control Panel > System Setting  >  Foundation  > JavaScript Loader .
+**Step 3:** Disable Expose global from Control Panel -> System Setting  ->  Foundation  -> JavaScript Loader .
 
 ![](https://github.com/knowarth-technologies/liferay-jasper-reports-portlet/blob/master/Images/Second.png)
 
@@ -29,7 +29,7 @@ Jasper report is most popular open source reporting engine. Keeping that in mind
 2. jasper-report-impl.jar
 3. jasper-report-web.jar
 
-**Step 5 :** Now add definition from Configuration > Report Admin Portlet.
+**Step 5 :** Now add definition from Configuration -> Report Admin -> Definitions.
 
 ![](https://github.com/knowarth-technologies/liferay-jasper-reports-portlet/blob/master/Images/Third.png)
 
